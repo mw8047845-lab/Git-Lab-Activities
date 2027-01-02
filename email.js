@@ -1,2 +1,3 @@
-const isValidEmail = (email) => /^[a-z0-9]+@[a-z]+\.com$/.test(email);
+const isValidEmail = (email) =>
+  typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
 module.exports = isValidEmail;
