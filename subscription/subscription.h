@@ -5,3 +5,4 @@ inline int planPrice(const std::string& plan) {
     if (plan == "pro") return 25;
     return -1;
 }
+inline int trialDays() { return 14; }
