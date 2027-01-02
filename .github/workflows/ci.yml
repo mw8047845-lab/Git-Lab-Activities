@@ -1,0 +1,14 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        run: g++ -std=c++17 -Wall -Wextra -Werror subscription/test.cpp -o tests
+      - name: Run tests
+        run: ./tests
